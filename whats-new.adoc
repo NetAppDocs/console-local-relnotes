@@ -18,6 +18,11 @@ Learn about the most recent changes to the features and data services that are p
 
 
 // end local content
+## 09 November 2026 
+
+include::_include/data-services-backup-recovery.adoc[]
+include::_whatsnew/2026-11-09_data-services-backup-recovery.adoc[leveloffset=+1]
+
 ## 26 October 2026 
 
 include::_include/data-services-backup-recovery.adoc[]
@@ -47,16 +52,4 @@ include::_whatsnew/2026-09-21_data-services-backup-recovery.adoc[leveloffset=+1]
 
 include::_include/data-services-backup-recovery.adoc[]
 include::_whatsnew/2026-09-16_data-services-backup-recovery.adoc[leveloffset=+1]
-
-## 17 August 2026 
-
-include::_include/data-services-backup-recovery.adoc[]
-include::_whatsnew/2026-08-17_data-services-backup-recovery.adoc[leveloffset=+1]
-
-## 10 August 2026 
-
-include::_include/console-local.adoc[]
-include::_whatsnew/2026-08-10_console-local.adoc[leveloffset=+1]
-include::_include/data-services-backup-recovery.adoc[]
-include::_whatsnew/2026-08-10_data-services-backup-recovery.adoc[leveloffset=+1]
 
